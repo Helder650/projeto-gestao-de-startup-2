@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin - LogicTech</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <section class="hero">
+
+        <h1>Painel Administrativo</h1>
+
+        <p>
+            Gerencie os conteúdos da LogicTech
+        </p>
+
+    </section>
+
+    <section style="
+max-width:900px;
+margin:auto;
+padding:20px;
+">
+
+        <div class="card">
+
+            <h2>Novo Conteúdo</h2>
+
+            <br>
+
+            <input id="titulo" placeholder="Título">
+
+            <br><br>
+
+            <input id="materia" placeholder="Matéria">
+
+            <br><br>
+
+            <input id="ano" placeholder="1º Ano, 2º Ano ou 3º Ano">
+
+            <br><br>
+
+            <input id="descricao" placeholder="Descrição">
+
+            <br><br>
+
+            <input id="visualizar" placeholder="Link de visualização">
+
+            <br><br>
+
+            <input id="download" placeholder="Link para download">
+
+            <br><br>
+
+            <button class="btn-admin" onclick="addContent()">
+                Adicionar Conteúdo
+            </button>
+
+        </div>
+
+        <h2 style="
+margin-top:40px;
+text-align:center;
+">
+            Conteúdos Cadastrados
+        </h2>
+
+        <div id="adminContents"></div>
+
+    </section>
+
+    <script src="js/admin.js"></script>
+
+</body>
+
+</html>

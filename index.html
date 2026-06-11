@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogicTech</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        
+        <h1>LogicTech</h1>
+
+        <p class="subtitle">
+            Menos tempo preparando, mais tempo ensinando.
+        </p>
+
+        <a href="#conteudos" class="btn-primary">
+            Explorar Conteúdos
+        </a>
+
+    </header>
+
+    <section class="about">
+
+        <h2>O que é a LogicTech?</h2>
+
+        <p>
+            A LogicTech é uma plataforma educacional desenvolvida para auxiliar
+            professores na preparação de aulas, disponibilizando apresentações
+            prontas organizadas por disciplina, conteúdo e série.
+        </p>
+
+    </section>
+
+    <section class="benefits">
+
+        <div class="benefit">
+            <i class="fas fa-book"></i>
+            <h3>Conteúdos Prontos</h3>
+            <p>Slides organizados e preparados para uso em sala.</p>
+        </div>
+
+        <div class="benefit">
+            <i class="fas fa-clock"></i>
+            <h3>Economia de Tempo</h3>
+            <p>Reduza horas de preparação de aula.</p>
+        </div>
+
+        <div class="benefit">
+            <i class="fas fa-graduation-cap"></i>
+            <h3>Por Série</h3>
+            <p>Conteúdos separados por ano escolar.</p>
+        </div>
+
+        <div class="benefit">
+            <i class="fas fa-cloud-download-alt"></i>
+            <h3>Download Fácil</h3>
+            <p>Acesse os materiais em poucos segundos.</p>
+        </div>
+
+    </section>
+
+    <section id="conteudos" class="content-section">
+
+        <h2>Biblioteca de Conteúdos</h2>
+
+        <input type="text" id="search" placeholder="Pesquisar conteúdo...">
+
+        <div class="filters">
+
+            <select id="subjectFilter">
+                <option value="Todos">Todas as Matérias</option>
+                <option>Matemática</option>
+                <option>História</option>
+                <option>Português</option>
+                <option>Geografia</option>
+                <option>Biologia</option>
+                <option>Filosofia</option>
+                <option>Sociologia</option>
+            </select>
+
+            <select id="yearFilter">
+                <option value="Todos">Todas as Séries</option>
+                <option>1º Ano</option>
+                <option>2º Ano</option>
+                <option>3º Ano</option>
+            </select>
+
+        </div>
+
+        <div id="stats" class="stats"></div>
+
+        <div id="cardsContainer" class="cards"></div>
+
+    </section>
+
+    <footer>
+
+        <p>© 2026 LogicTech</p>
+
+        <a href="admin.html">
+            Painel Administrativo
+        </a>
+
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
